@@ -16,3 +16,5 @@ SIP VoIP Softphone.
 ### [Zoiper](https://www.zoiper.com/)
 
 FREE IAX and SIP softphone application for voip calls over 3G or WiFi. There are NO ADVERTISEMENTS.
+
+Please not that Zoiper offers mandatory SRTP and not optimistic SRTP so must set `media_encryption_optimistic=no` in `pjsip_wizard.conf`
